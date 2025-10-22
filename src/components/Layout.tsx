@@ -24,7 +24,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         <div className="max-w-md mx-auto px-4">
           <div className="flex justify-around py-2">
             <NavLink
-              to="/dashboard"
+              to="/radar-pay"
               className={({ isActive }) =>
                 `flex flex-col items-center py-2 px-4 rounded-lg transition-all ${
                   isActive
