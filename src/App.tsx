@@ -13,8 +13,8 @@ function App() {
       <div className="min-h-screen bg-gradient-to-br from-slate-900 via-red-900 to-slate-900">
         <Layout>
           <Routes>
-            <Route path="/" element={<Navigate to="/dashboard" replace />} />
-            <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/" element={<Navigate to="/radar-pay" replace />} />
+            <Route path="/radar-pay" element={<Dashboard />} />
             <Route path="/gastos" element={<Gastos />} />
             <Route path="/configuracoes" element={<Configuracoes />} />
           </Routes>
