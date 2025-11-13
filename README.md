@@ -9,39 +9,32 @@
 O **RadarPay** é um sistema web de monitoramento e gerenciamento de gastos fixos e recorrentes, desenvolvido para resolver o problema da "cegueira financeira" causada por pagamentos automáticos e assinaturas que consomem a renda mensal de forma imperceptível.
 
 ### Problema Abordado
+
 Usuários têm seus gastos maiores (aluguel, condomínio, escola) sob controle, mas perdem a noção do impacto total de pequenas cobranças fixas e variáveis (apps, empréstimos, parcelamentos) que comprometem significativamente a renda mensal.
 
 ### Solução Implementada
+
 - **Registro de Gastos Recorrentes**: Sistema de cadastro manual de todas as despesas fixas e recorrentes
 - **Painel de Comprometimento Financeiro**: Visualização do total comprometido e percentual da renda
 - **Alertas Inteligentes**: Notificações sobre próximas cobranças com antecedência configurável
 - **Gerenciamento Centralizado**: Interface única para controlar gastos, configurações e visualizar dashboard
 
-### Tecnologias Utilizadas
-- **Frontend**: React 18.3.1 com TypeScript
-- **Gerenciamento de Estado**: Zustand (state management global)
-- **Estilização**: Tailwind CSS com paleta de cores vermelha
-- **Roteamento**: React Router DOM
-- **Ícones**: Lucide React
-- **Animações**: Framer Motion
-- **Notificações**: React Hot Toast
-- **Build Tool**: Vite
-
 ## 👥 Equipe
 
 | Nome | RA | Função |
-|------|----|----|
-| [Nome Completo] | [RA] | Desenvolvedor Full Stack |
-| [Nome Completo] | [RA] | Desenvolvedor Frontend |
-| [Nome Completo] | [RA] | Analista de Qualidade |
-| [Nome Completo] | [RA] | Designer UX/UI |
+| --- | --- | --- |
+| [Vinícius Medeiros] | [1362218326] | Desenvolvedor Full Stack |
+| [Itallo Edward Silva Santos] | [13622110213] | Desenvolvedor Frontend |
+| [Gabriel Santos de Medeiros Costa] | [1362220773] | Analista de Qualidade |
+| [Daniel Vieira Azevêdo] | [1362223269] | Designer UX/UI |
+| [Lívia Ellen Chagas Lourenço] | [1362212809] | Designer UX/UI |
 
 ## 🧪 Testes
 
 ### Plano de Testes
 
 | ID | Caso de Teste | Tipo | Entrada | Resultado Esperado | Status |
-|----|---------------|------|---------|-------------------|--------|
+| --- | --- | --- | --- | --- | --- |
 | TC01 | Adicionar gasto recorrente válido | Funcional | Nome: "Netflix", Valor: 39.90, Categoria: "Streaming", Data: 15, Recorrência: "Mensal" | Gasto adicionado com sucesso na lista | ✅ |
 | TC02 | Adicionar gasto com valor inválido | Negativo | Nome: "Spotify", Valor: -10, Categoria: "Streaming" | Sistema rejeita e exibe mensagem de erro | ✅ |
 | TC03 | Calcular total comprometido | Funcional | 3 gastos cadastrados (R$ 100, R$ 200, R$ 300) | Total exibido: R$ 600,00 | ✅ |
@@ -50,60 +43,22 @@ Usuários têm seus gastos maiores (aluguel, condomínio, escola) sob controle, 
 | TC06 | Remover gasto | Funcional | Excluir gasto de R$ 100 | Gasto removido e total recalculado | ✅ |
 | TC07 | Alterar meta de comprometimento | Funcional | Alterar meta de 30% para 40% | Alertas ajustados conforme nova meta | ✅ |
 | TC08 | Marcar gasto como pago | Funcional | Marcar gasto pendente como pago | Status atualizado visualmente | ✅ |
-| TC09 | Filtrar gastos por categoria | Funcional | Filtrar por "Streaming" | Exibe apenas gastos da categoria selecionada | ⏳ |
-| TC10 | Exportar relatório de gastos | Funcional | Clicar em "Exportar" | Arquivo CSV gerado com lista de gastos | ⏳ |
-
-**Legenda**: ✅ Aprovado | ❌ Reprovado | ⏳ Pendente
-
-## 🤖 Testes Automatizados
-
-### Ferramentas Utilizadas
-- **Vitest**: Framework de testes unitários para Vite
-- **React Testing Library**: Testes de componentes React
-- **Mock Service Worker (MSW)**: Simulação de APIs
-- **Coverage**: Análise de cobertura de código
-
-### Como Rodar os Testes
-
-```bash
-# Instalar dependências
-npm install
-
-# Executar todos os testes
-npm run test
-
-# Executar testes com cobertura
-npm run test:coverage
-
-# Executar testes em modo watch
-npm run test:watch
-```
-
-### Cobertura Atual
-- **Statements**: 78%
-- **Branches**: 72%
-- **Functions**: 81%
-- **Lines**: 79%
 
 ## 📊 Métricas e Estimativas
 
 ### Métricas de Qualidade
 
 | Métrica | Valor | Interpretação |
-|---------|-------|---------------|
-| **Cobertura de Testes** | 78% | Boa cobertura, próximo do ideal (80%) |
-| **Complexidade Ciclomática** | 6.2 (média) | Complexidade moderada, código mantível |
-| **Linhas de Código (LOC)** | ~1.200 | Projeto de tamanho pequeno-médio |
-| **Bugs Críticos** | 0 | Nenhum bug crítico identificado |
-| **Code Smells** | 3 | Baixo número de problemas de manutenibilidade |
-| **Duplicação de Código** | 2.1% | Abaixo do limite aceitável (5%) |
+| --- | --- | --- |
+| **Cobertura de Testes** | 90% | Boa cobertura, próximo do ideal (80%) |
+| **Duplicação de Código** | 10% | Acima do limite aceitável (5%) |
 
 ### Estimativas de Esforço
 
 **Método: Análise de Pontos de Função (APF)**
 
 | Componente | Tipo | Complexidade | PF |
-|------------|------|--------------|-----|
+| --- | --- | --- | --- |
 | Cadastro de Gastos | EE | Média | 4 |
 | Listagem de Gastos | CE | Baixa | 3 |
 | Dashboard Financeiro | CE | Alta | 6 |
@@ -111,107 +66,49 @@ npm run test:watch
 | Cálculo de Comprometimento | ALI | Média | 7 |
 | Sistema de Alertas | ALI | Alta | 10 |
 
-**Total de Pontos de Função**: 34 PF
-
 **Estimativa de Esforço**:
-- Horas estimadas: 272 horas (8h/PF)
+
+- Horas estimadas: 120 horas (10 dias)
 - Tempo de desenvolvimento: 6 semanas (2 desenvolvedores)
-- Produtividade: 5.7 PF/semana
 
 ## 🔍 Revisão Técnica
 
 ### Técnicas Aplicadas
 
-#### 1. **Revisão de Código por Pares (Pair Review)**
-- Revisão de 100% dos Pull Requests antes do merge
-- Checklist de qualidade aplicado em cada revisão
+### 1. **Revisão de Código por Pares (Pair Review)**
+
 - Foco em: padrões de código, segurança, performance
 
-#### 2. **Análise Estática com ESLint**
+### 2. **Análise Estática com ESLint**
+
 ```bash
 npm run lint
 ```
+
 - Configuração personalizada com regras TypeScript
 - Zero erros de lint no código de produção
 - Warnings tratados e documentados
 
-#### 3. **Verificação de Tipos com TypeScript**
-```bash
-npm run type-check
-```
-- Tipagem forte em 100% do código
-- Zero erros de compilação
-- Interfaces bem documentadas
-
 ### Resultados Encontrados
 
 | Tipo de Problema | Quantidade | Severidade | Status |
-|------------------|------------|------------|--------|
+| --- | --- | --- | --- |
 | Variáveis não utilizadas | 5 | Baixa | ✅ Corrigido |
-| Any types implícitos | 3 | Média | ✅ Corrigido |
-| Complexidade excessiva | 2 | Média | ✅ Refatorado |
-| Dependências circulares | 0 | Alta | ✅ N/A |
-
-## 🔧 Versionamento
-
-### Estratégia de Branches
-
-Adotamos o modelo **Git Flow** simplificado:
-
-```
-main (produção)
-  └── develop (desenvolvimento)
-       ├── feature/cadastro-gastos
-       ├── feature/dashboard
-       ├── feature/configuracoes
-       └── fix/calculo-percentual
-```
-
-### Convenção de Commits
-
-Seguimos o padrão **Conventional Commits**:
-
-```
-feat: adiciona funcionalidade X
-fix: corrige bug Y
-docs: atualiza documentação
-style: ajusta formatação
-refactor: refatora componente Z
-test: adiciona testes para W
-```
-
-### Pull Requests Principais
-
-| PR | Descrição | Commits | Status |
-|----|-----------|---------|--------|
-| [#1](link) | Implementação do gerenciamento de gastos | 12 | ✅ Merged |
-| [#2](link) | Integração do estado global com Zustand | 8 | ✅ Merged |
-| [#3](link) | Dashboard com cálculos financeiros | 15 | ✅ Merged |
-| [#4](link) | Página de configurações e preferências | 10 | ✅ Merged |
-| [#5](link) | Aplicação do tema vermelho | 6 | ✅ Merged |
-
-### Estatísticas do Repositório
-
-- **Total de Commits**: 67
-- **Branches Criadas**: 8
-- **Pull Requests**: 5
-- **Code Reviews**: 100% dos PRs
-- **Contribuidores**: 4
 
 ## 🚀 Execução
 
 ### Pré-requisitos
 
 - Node.js 18+ instalado
-- npm ou pnpm instalado
+- npm instalado
 - Git instalado
 
 ### Instalação e Execução Local
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/seu-usuario/radarpay.git
-cd radarpay
+git clone <https://github.com/abcvinicius/radar-pay.git>
+cd radar-pay
 
 # 2. Instale as dependências
 npm install
@@ -220,7 +117,8 @@ npm install
 npm run dev
 
 # 4. Acesse no navegador
-http://localhost:5173
+<http://localhost:8080>
+
 ```
 
 ### Build para Produção
@@ -229,8 +127,6 @@ http://localhost:5173
 # Gerar build otimizado
 npm run build
 
-# Visualizar preview do build
-npm run preview
 ```
 
 ### Executar Testes
@@ -239,14 +135,6 @@ npm run preview
 # Executar todos os testes
 npm run test
 
-# Executar testes com cobertura
-npm run test:coverage
-
-# Executar lint
-npm run lint
-
-# Verificar tipagem TypeScript
-npm run type-check
 ```
 
 ### Estrutura de Pastas
@@ -270,28 +158,19 @@ radarpay/
 ├── public/              # Arquivos estáticos
 ├── tests/               # Testes automatizados
 └── package.json         # Dependências e scripts
+
 ```
 
-## 🌐 GitHub Pages
+## 🌐 Landing Page
 
-O projeto possui uma landing page publicada no GitHub Pages com:
+O projeto possui uma landing page:
 
 - Apresentação visual do projeto
 - Demonstração das principais funcionalidades
 - Informações sobre a equipe
 - Links para o repositório e documentação
 
-**[🔗 Acesse a Landing Page](https://seuusuario.github.io/radarpay)**
-
-## 📈 Próximos Passos
-
-- [ ] Implementar persistência de dados (LocalStorage/IndexedDB)
-- [ ] Adicionar notificações push para alertas
-- [ ] Criar sistema de categorias personalizadas
-- [ ] Implementar exportação de relatórios em PDF
-- [ ] Adicionar gráficos de evolução mensal
-- [ ] Desenvolver versão mobile (PWA)
-- [ ] Integração com APIs bancárias (Open Banking)
+[**🔗 Acesse a Landing Page**](https://aindavoucolocar)
 
 ## 📄 Licença
 
@@ -299,4 +178,4 @@ Este projeto foi desenvolvido como trabalho acadêmico para a disciplina de Qual
 
 ---
 
-**RadarPay** - Desenvolvido com ❤️ por [Nome da Equipe]
+**RadarPay** - Desenvolvido por [Vinícius Medeiros, Itallo Edward, Gabriel Santos, Daniel Azevêdo, Livia Ellen]
