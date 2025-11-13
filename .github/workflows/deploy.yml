@@ -25,7 +25,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: '22'   # pode ser 20, 22, etc
+          node-version: "22" # pode usar 20 ou 22, mas deixa fixo
 
       - name: Install dependencies
         run: npm install
