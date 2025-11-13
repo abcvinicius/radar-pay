@@ -117,7 +117,7 @@ npm install
 npm run dev
 
 # 4. Acesse no navegador
-<http://localhost:8080>
+<http://localhost:8080/radar-pay/>
 
 ```
 
@@ -170,7 +170,7 @@ O projeto possui uma landing page:
 - Informações sobre a equipe
 - Links para o repositório e documentação
 
-[**🔗 Acesse a Landing Page**](https://aindavoucolocar)
+[**🔗 Acesse a Landing Page**](https://abcvinicius.github.io/radar-pay)
 
 ## 📄 Licença
 
